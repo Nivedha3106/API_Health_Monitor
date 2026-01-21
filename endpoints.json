@@ -1,0 +1,20 @@
+[
+  {
+    "id": "healthy-api",
+    "url": "http://localhost:5000/health",
+    "timeout": 2,
+    "expected_status": 200
+  },
+  {
+    "id": "failing-api",
+    "url": "http://localhost:5000/health/fail",
+    "timeout": 2,
+    "expected_status": 200
+  },
+  {
+    "id": "slow-api",
+    "url": "http://localhost:5000/health/slow",
+    "timeout": 2,
+    "expected_status": 200
+  }
+]
